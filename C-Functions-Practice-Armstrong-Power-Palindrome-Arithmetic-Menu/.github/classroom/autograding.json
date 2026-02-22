@@ -1,0 +1,64 @@
+{
+  "tests": [
+    {
+      "name": "Ex0",
+      "setup": "make compTest",
+      "run": "./a.out \"2: Ex0\" ",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 10
+    },
+    {
+      "name": "Ex1",
+      "setup": "make compTest",
+      "run": "./a.out \"2: Ex1\" ",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 10
+    },
+    {
+      "name": "Ex2",
+      "setup": "make compTest",
+      "run": "./a.out \"2: Ex2\" ",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 10
+    },
+    {
+      "name": "Ex3",
+      "setup": "make compTest",
+      "run": "./a.out \"2: Ex3\" ",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 10
+    },
+    {
+      "name": "Ex5",
+      "setup": "make compTest",
+      "run": "./a.out \"2: Ex5\" ",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 10
+    },
+    {
+      "name": "Ex6",
+      "setup": "make compTest",
+      "run": "./a.out \"2: Ex6\" ",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 10
+    }
+  ]
+}
